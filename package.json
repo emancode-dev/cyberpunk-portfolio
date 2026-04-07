@@ -1,0 +1,31 @@
+{
+  "name": "eman-portfolio",
+  "version": "2.0.77",
+  "description": "Professional cyberpunk-themed portfolio website for Eman Amir Niazi - Frontend Developer & AI Engineer",
+  "main": "index.html",
+  "type": "module",
+  "scripts": {
+    "dev": "python -m http.server 5000 --bind 127.0.0.1",
+    "start": "python -m http.server 5000 --bind 127.0.0.1",
+    "serve": "npx http-server -p 8000",
+    "open": "start http://localhost:5000"
+  },
+  "keywords": [
+    "portfolio",
+    "frontend",
+    "developer",
+    "ai-engineer",
+    "web-development",
+    "responsive-design"
+  ],
+  "author": "Eman Amir Niazi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/emancode-dev/portfolio"
+  },
+  "bugs": {
+    "url": "https://github.com/emancode-dev/portfolio/issues"
+  },
+  "homepage": "https://portfolio.example.com"
+}
